@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <style>
+        /* Menu trái */
+        #menutrai {
+            font-family:'Times New Roman', Times, serif;
+            font-size: 13px;
+        }
+        #menutrai ul {
+            margin-right: 10px;
+            padding: 0;
+        }
+        #menutrai ul li {
+            list-style-type: none;
+            margin-left: 10px;
+        }
+        
+        a.menutrai:link {
+            color: #b22d30;
+            font-family:'Times New Roman', Times, serif;
+            text-decoration: none;
+        }
+        a.menutrai:visited {
+            color: #b22d30;
+            font-family:'Times New Roman', Times, serif;
+            font-weight: 700;
+        }
+        a.menutrai:hover {
+            color: #5426d1;
+            font-family:'Times New Roman', Times, serif;
+        }
+        a.menutrai:active {
+            color: #190c3f;
+            font-family:'Times New Roman', Times, serif;
+        }
+
+        /* Menu ngang dưới banner */
+        #menubar {
+            background-color: #b22d30;
+            height: 52px;
+        }
+        #menubar ul {
+            display: flex;
+            flex-direction: row;
+            justify-content: center;
+            align-items: center;
+            list-style-type: none;
+            margin: 0;
+            padding: 0;
+            height: 100%;
+        }
+        #menubar ul li {
+            margin: 0 20px;
+        }
+        #menubar ul li a {
+    color: #fff;
+    text-decoration: none;
+    font-family:'Times New Roman', Times, serif;
+    font-size: 16px;
+    font-weight: bold;
+    position: relative; /* để gạch chân tách 6px */
+}
+
+#menubar ul li a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -6px; /* cách chữ 6px */
+    width: 0;
+    height: 2px;
+    background-color: #fff;
+    transition: width 0.3s ease;
+}
+
+#menubar ul li a:hover::after {
+    width: 100%;
+}
+
+    </style>
+</head>
+<body>
+    <header>
+        <link rel="stylesheet" href="css/layout.css"/>
+
+        <div id="header" style="display: flex;flex-direction: column;height: 180px;background-color: aqua;">
+            <div id="banner" style="height: 126px; background-color: #fff; display: flex; flex-direction: row;text-align: center;justify-content: center;align-items: center;">
+                <div id="divmenutrai">
+                    <nav id="menutrai">
+                        <ul style="display: flex; flex-direction: row;width: 270px;">
+                            <li><a href="https://www.kthcm.edu.vn/" class="menutrai">TRANG CHỦ</a></li>
+                            <li><a class="menutrai">EGOV</a></li>
+                            <li><a class="menutrai">SINH VIÊN</a></li>
+                        </ul>
+                    </nav>
+                </div>
+                <div style="width: 1000px; text-align:center;">
+                    <img src="images/Ten-truong-do-1000x159.png" width="500" height="80"/>
+                </div>
+                <div>
+                    Tìm kiếm
+                </div>
+            </div>
+
+            <!-- Menu ngang -->
+            <div id="menubar">
+                <ul>
+                    <li><a href="#">GIỚI THIỆU</a>
+                    </li>
+                    <li><a href="#">TIN TỨC - SỰ KIỆN</a></li>
+                    <li><a href="#">TUYỂN SINH</a></li>
+                    <li><a href="#">CÔNG KHAI GIÁO DỤC</a></li>
+                    <li><a href="#">CƠ CẤU TỔ CHỨC</a></li>
+                    <li><a href="#">LIÊN KẾT</a></li>
+                </ul>
+            </div>
+        </div>
+    </header>
+
+    <body>
+    </body>
+
+    <footer>
+    </footer>
+</body>
+</html>
